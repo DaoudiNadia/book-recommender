@@ -1,5 +1,3 @@
-# test
-
 BESSER project repository.
 
 ## About
