@@ -1,0 +1,1097 @@
+{
+  "id": "77d1008c-d24f-4534-8a7a-e3e6c80bd88c",
+  "type": "Project",
+  "name": "test",
+  "description": "New project",
+  "owner": "User",
+  "createdAt": "2026-01-13T12:20:25.203Z",
+  "currentDiagramType": "ClassDiagram",
+  "diagrams": {
+    "ClassDiagram": {
+      "id": "d6a296d9-7f93-4f63-8d4e-4c571b60b50a",
+      "title": "Class Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "ClassDiagram",
+        "size": {
+          "width": 1674.3999938964844,
+          "height": 780
+        },
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "elements": {
+          "41571692-f0b8-4bd8-838e-4d3799087c62": {
+            "id": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "name": "Book",
+            "type": "Class",
+            "owner": null,
+            "bounds": {
+              "x": -170,
+              "y": 0,
+              "width": 210,
+              "height": 310
+            },
+            "attributes": [
+              "9b2f72f6-be18-4c60-9163-ee2f592366d7",
+              "2598b03d-44e7-4d4e-b0ac-010b5272e5b2",
+              "3cec5da2-cb01-4831-8d9c-31ca1ef5ab44",
+              "5df6eac6-b662-429a-a2cb-716e781e8bf6",
+              "fc56d011-6186-4cb8-9eb4-0f6a827fdc2b",
+              "fdc6abde-d77c-443d-af0c-55b1f81e7345",
+              "7e9fa059-80c1-4b39-ac46-4dd7bd7edf7e",
+              "e8bab3d1-0d76-4ca8-b24b-9ad34f24d505"
+            ],
+            "methods": [
+              "200ebfc8-1c11-4097-b3f8-bb05178efeb7"
+            ]
+          },
+          "9b2f72f6-be18-4c60-9163-ee2f592366d7": {
+            "id": "9b2f72f6-be18-4c60-9163-ee2f592366d7",
+            "name": "id",
+            "type": "ClassAttribute",
+            "owner": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "bounds": {
+              "x": -169.5,
+              "y": 40.5,
+              "width": 209,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "int",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "2598b03d-44e7-4d4e-b0ac-010b5272e5b2": {
+            "id": "2598b03d-44e7-4d4e-b0ac-010b5272e5b2",
+            "name": "title",
+            "type": "ClassAttribute",
+            "owner": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "bounds": {
+              "x": -169.5,
+              "y": 70.5,
+              "width": 209,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "3cec5da2-cb01-4831-8d9c-31ca1ef5ab44": {
+            "id": "3cec5da2-cb01-4831-8d9c-31ca1ef5ab44",
+            "name": "author",
+            "type": "ClassAttribute",
+            "owner": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "bounds": {
+              "x": -169.5,
+              "y": 100.5,
+              "width": 209,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "5df6eac6-b662-429a-a2cb-716e781e8bf6": {
+            "id": "5df6eac6-b662-429a-a2cb-716e781e8bf6",
+            "name": "genres",
+            "type": "ClassAttribute",
+            "owner": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "bounds": {
+              "x": -169.5,
+              "y": 130.5,
+              "width": 209,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "fc56d011-6186-4cb8-9eb4-0f6a827fdc2b": {
+            "id": "fc56d011-6186-4cb8-9eb4-0f6a827fdc2b",
+            "name": "page_count",
+            "type": "ClassAttribute",
+            "owner": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "bounds": {
+              "x": -169.5,
+              "y": 160.5,
+              "width": 209,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "int",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "fdc6abde-d77c-443d-af0c-55b1f81e7345": {
+            "id": "fdc6abde-d77c-443d-af0c-55b1f81e7345",
+            "name": "avg_rating",
+            "type": "ClassAttribute",
+            "owner": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "bounds": {
+              "x": -169.5,
+              "y": 190.5,
+              "width": 209,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "float",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "7e9fa059-80c1-4b39-ac46-4dd7bd7edf7e": {
+            "id": "7e9fa059-80c1-4b39-ac46-4dd7bd7edf7e",
+            "name": "ratings_count",
+            "type": "ClassAttribute",
+            "owner": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "bounds": {
+              "x": -169.5,
+              "y": 220.5,
+              "width": 209,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "int",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "e8bab3d1-0d76-4ca8-b24b-9ad34f24d505": {
+            "id": "e8bab3d1-0d76-4ca8-b24b-9ad34f24d505",
+            "name": "year",
+            "type": "ClassAttribute",
+            "owner": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "bounds": {
+              "x": -169.5,
+              "y": 250.5,
+              "width": 209,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "int",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "200ebfc8-1c11-4097-b3f8-bb05178efeb7": {
+            "id": "200ebfc8-1c11-4097-b3f8-bb05178efeb7",
+            "name": "+ check_match_method()",
+            "type": "ClassMethod",
+            "owner": "41571692-f0b8-4bd8-838e-4d3799087c62",
+            "bounds": {
+              "x": -169.5,
+              "y": 280.5,
+              "width": 209,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "73b07731-09e9-4bff-afc6-e4f302ff940c": {
+            "id": "73b07731-09e9-4bff-afc6-e4f302ff940c",
+            "name": "LengthPreference",
+            "type": "Enumeration",
+            "owner": null,
+            "bounds": {
+              "x": 260,
+              "y": -280,
+              "width": 160,
+              "height": 170
+            },
+            "attributes": [
+              "4d66fff4-290e-4a99-98a7-9169a7772df5",
+              "4629b261-ea92-401f-8740-9af2c8d8bc1a",
+              "0999686f-d732-4963-9fb5-52137ae0426e",
+              "a518291f-8a35-40a7-b646-19237e5a7343"
+            ],
+            "methods": []
+          },
+          "4d66fff4-290e-4a99-98a7-9169a7772df5": {
+            "id": "4d66fff4-290e-4a99-98a7-9169a7772df5",
+            "name": "SHORT",
+            "type": "ClassAttribute",
+            "owner": "73b07731-09e9-4bff-afc6-e4f302ff940c",
+            "bounds": {
+              "x": 260.5,
+              "y": -229.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "4629b261-ea92-401f-8740-9af2c8d8bc1a": {
+            "id": "4629b261-ea92-401f-8740-9af2c8d8bc1a",
+            "name": "MEDIUM",
+            "type": "ClassAttribute",
+            "owner": "73b07731-09e9-4bff-afc6-e4f302ff940c",
+            "bounds": {
+              "x": 260.5,
+              "y": -199.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "0999686f-d732-4963-9fb5-52137ae0426e": {
+            "id": "0999686f-d732-4963-9fb5-52137ae0426e",
+            "name": "LONG",
+            "type": "ClassAttribute",
+            "owner": "73b07731-09e9-4bff-afc6-e4f302ff940c",
+            "bounds": {
+              "x": 260.5,
+              "y": -169.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "a518291f-8a35-40a7-b646-19237e5a7343": {
+            "id": "a518291f-8a35-40a7-b646-19237e5a7343",
+            "name": "ANY",
+            "type": "ClassAttribute",
+            "owner": "73b07731-09e9-4bff-afc6-e4f302ff940c",
+            "bounds": {
+              "x": 260.5,
+              "y": -139.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "950309c9-ddfd-4892-b7b1-2abf4efd9e8c": {
+            "id": "950309c9-ddfd-4892-b7b1-2abf4efd9e8c",
+            "name": "PopularityPreference",
+            "type": "Enumeration",
+            "owner": null,
+            "bounds": {
+              "x": 50,
+              "y": -320,
+              "width": 180,
+              "height": 140
+            },
+            "attributes": [
+              "3ba8153b-a7bb-4874-9609-a526927b3b74",
+              "2b4c5801-b299-4082-8722-8295182ff65a",
+              "c7e4114f-2551-4db2-b718-00a42d5d2d4f"
+            ],
+            "methods": []
+          },
+          "3ba8153b-a7bb-4874-9609-a526927b3b74": {
+            "id": "3ba8153b-a7bb-4874-9609-a526927b3b74",
+            "name": "POPULAR",
+            "type": "ClassAttribute",
+            "owner": "950309c9-ddfd-4892-b7b1-2abf4efd9e8c",
+            "bounds": {
+              "x": 50.5,
+              "y": -269.5,
+              "width": 179,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "2b4c5801-b299-4082-8722-8295182ff65a": {
+            "id": "2b4c5801-b299-4082-8722-8295182ff65a",
+            "name": "HIDDEN_GEM",
+            "type": "ClassAttribute",
+            "owner": "950309c9-ddfd-4892-b7b1-2abf4efd9e8c",
+            "bounds": {
+              "x": 50.5,
+              "y": -239.5,
+              "width": 179,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "c7e4114f-2551-4db2-b718-00a42d5d2d4f": {
+            "id": "c7e4114f-2551-4db2-b718-00a42d5d2d4f",
+            "name": "ANY",
+            "type": "ClassAttribute",
+            "owner": "950309c9-ddfd-4892-b7b1-2abf4efd9e8c",
+            "bounds": {
+              "x": 50.5,
+              "y": -209.5,
+              "width": 179,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "a5161955-bec1-43b4-a263-9907396145e5": {
+            "id": "a5161955-bec1-43b4-a263-9907396145e5",
+            "name": "Genre",
+            "type": "Enumeration",
+            "owner": null,
+            "bounds": {
+              "x": 150,
+              "y": 0,
+              "width": 160,
+              "height": 350
+            },
+            "attributes": [
+              "3546d136-d970-4e52-b927-7787d61d1288",
+              "270ee323-4b03-4043-b8a6-2fd596b5f765",
+              "057461f6-e420-4199-a4be-08cd09dfa105",
+              "c2ebf2e5-0ee4-49ee-9a9f-93abd1c8a0b2",
+              "dd745ae6-0052-428c-9c2a-f1051310b36d",
+              "eab2758d-11f0-461e-bd27-df183785d635",
+              "a5a33a16-4d22-48e3-9c86-b413e0f9287a",
+              "853093bf-6cb8-4b0b-b12d-ef0b210f155b",
+              "b97f8edf-ff39-4695-a99e-6252ef0ec877",
+              "659dedb4-e1e2-49c1-9596-81332c562585"
+            ],
+            "methods": []
+          },
+          "3546d136-d970-4e52-b927-7787d61d1288": {
+            "id": "3546d136-d970-4e52-b927-7787d61d1288",
+            "name": "FICTION",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 50.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "270ee323-4b03-4043-b8a6-2fd596b5f765": {
+            "id": "270ee323-4b03-4043-b8a6-2fd596b5f765",
+            "name": "NONFICTION",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 80.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "057461f6-e420-4199-a4be-08cd09dfa105": {
+            "id": "057461f6-e420-4199-a4be-08cd09dfa105",
+            "name": "MYSTERY",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 110.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "c2ebf2e5-0ee4-49ee-9a9f-93abd1c8a0b2": {
+            "id": "c2ebf2e5-0ee4-49ee-9a9f-93abd1c8a0b2",
+            "name": "SCIFI",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 140.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "dd745ae6-0052-428c-9c2a-f1051310b36d": {
+            "id": "dd745ae6-0052-428c-9c2a-f1051310b36d",
+            "name": "FANTASY",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 170.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "eab2758d-11f0-461e-bd27-df183785d635": {
+            "id": "eab2758d-11f0-461e-bd27-df183785d635",
+            "name": "ROMANCE",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 200.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "a5a33a16-4d22-48e3-9c86-b413e0f9287a": {
+            "id": "a5a33a16-4d22-48e3-9c86-b413e0f9287a",
+            "name": "THRILLER",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 230.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "853093bf-6cb8-4b0b-b12d-ef0b210f155b": {
+            "id": "853093bf-6cb8-4b0b-b12d-ef0b210f155b",
+            "name": "BIOGRAPHY",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 260.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "b97f8edf-ff39-4695-a99e-6252ef0ec877": {
+            "id": "b97f8edf-ff39-4695-a99e-6252ef0ec877",
+            "name": "HISTORY",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 290.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "659dedb4-e1e2-49c1-9596-81332c562585": {
+            "id": "659dedb4-e1e2-49c1-9596-81332c562585",
+            "name": "SELFHELP",
+            "type": "ClassAttribute",
+            "owner": "a5161955-bec1-43b4-a263-9907396145e5",
+            "bounds": {
+              "x": 150.5,
+              "y": 320.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "bf297626-5440-406f-8300-4354a72f39d7": {
+            "id": "bf297626-5440-406f-8300-4354a72f39d7",
+            "name": "User",
+            "type": "Class",
+            "owner": null,
+            "bounds": {
+              "x": -760,
+              "y": -340,
+              "width": 160,
+              "height": 100
+            },
+            "attributes": [
+              "182a97e4-3195-4b3a-8cda-70dafe681657",
+              "19c0174d-9410-42d1-bc82-40c7b172f50c"
+            ],
+            "methods": []
+          },
+          "182a97e4-3195-4b3a-8cda-70dafe681657": {
+            "id": "182a97e4-3195-4b3a-8cda-70dafe681657",
+            "name": "id",
+            "type": "ClassAttribute",
+            "owner": "bf297626-5440-406f-8300-4354a72f39d7",
+            "bounds": {
+              "x": -759.5,
+              "y": -299.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "int",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "19c0174d-9410-42d1-bc82-40c7b172f50c": {
+            "id": "19c0174d-9410-42d1-bc82-40c7b172f50c",
+            "name": "name",
+            "type": "ClassAttribute",
+            "owner": "bf297626-5440-406f-8300-4354a72f39d7",
+            "bounds": {
+              "x": -759.5,
+              "y": -269.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "dcb8fb04-2b21-42da-a434-3ff82c402e22": {
+            "id": "dcb8fb04-2b21-42da-a434-3ff82c402e22",
+            "name": "UserPreference",
+            "type": "Class",
+            "owner": null,
+            "bounds": {
+              "x": -350,
+              "y": -370,
+              "width": 350,
+              "height": 190
+            },
+            "attributes": [
+              "6727318b-6f60-4f5a-aa82-d644898bba82",
+              "3685fc9e-ad15-4188-b2c1-05a0cb7184d9",
+              "387839b6-7ef8-4ae7-85a8-8ee0a4cb4129",
+              "da9599ee-37b6-4c33-be1d-293328e9439f",
+              "9279e382-4eda-4848-876f-6dbd666957fd"
+            ],
+            "methods": []
+          },
+          "6727318b-6f60-4f5a-aa82-d644898bba82": {
+            "id": "6727318b-6f60-4f5a-aa82-d644898bba82",
+            "name": "id",
+            "type": "ClassAttribute",
+            "owner": "dcb8fb04-2b21-42da-a434-3ff82c402e22",
+            "bounds": {
+              "x": -349.5,
+              "y": -329.5,
+              "width": 349,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "int",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "3685fc9e-ad15-4188-b2c1-05a0cb7184d9": {
+            "id": "3685fc9e-ad15-4188-b2c1-05a0cb7184d9",
+            "name": "preferred_genres",
+            "type": "ClassAttribute",
+            "owner": "dcb8fb04-2b21-42da-a434-3ff82c402e22",
+            "bounds": {
+              "x": -349.5,
+              "y": -299.5,
+              "width": 349,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "387839b6-7ef8-4ae7-85a8-8ee0a4cb4129": {
+            "id": "387839b6-7ef8-4ae7-85a8-8ee0a4cb4129",
+            "name": "length_preference",
+            "type": "ClassAttribute",
+            "owner": "dcb8fb04-2b21-42da-a434-3ff82c402e22",
+            "bounds": {
+              "x": -349.5,
+              "y": -269.5,
+              "width": 349,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "LengthPreference",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "da9599ee-37b6-4c33-be1d-293328e9439f": {
+            "id": "da9599ee-37b6-4c33-be1d-293328e9439f",
+            "name": "popularity_preference",
+            "type": "ClassAttribute",
+            "owner": "dcb8fb04-2b21-42da-a434-3ff82c402e22",
+            "bounds": {
+              "x": -349.5,
+              "y": -239.5,
+              "width": 349,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "PopularityPreference",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "9279e382-4eda-4848-876f-6dbd666957fd": {
+            "id": "9279e382-4eda-4848-876f-6dbd666957fd",
+            "name": "min_rating",
+            "type": "ClassAttribute",
+            "owner": "dcb8fb04-2b21-42da-a434-3ff82c402e22",
+            "bounds": {
+              "x": -349.5,
+              "y": -209.5,
+              "width": 349,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "float",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "c09d4937-80c8-4acf-bd3b-de3d7918a337": {
+            "id": "c09d4937-80c8-4acf-bd3b-de3d7918a337",
+            "name": "Recommendation",
+            "type": "Class",
+            "owner": null,
+            "bounds": {
+              "x": -800,
+              "y": -10,
+              "width": 190,
+              "height": 130
+            },
+            "attributes": [
+              "4b60c53f-6553-4570-9202-84373178dff2",
+              "a4717094-465e-446e-8fe8-f74db65be43d"
+            ],
+            "methods": [
+              "32a2fe39-e6f0-4933-9883-f4b8a94e08c7"
+            ]
+          },
+          "4b60c53f-6553-4570-9202-84373178dff2": {
+            "id": "4b60c53f-6553-4570-9202-84373178dff2",
+            "name": "id",
+            "type": "ClassAttribute",
+            "owner": "c09d4937-80c8-4acf-bd3b-de3d7918a337",
+            "bounds": {
+              "x": -799.5,
+              "y": 30.5,
+              "width": 189,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "int",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "a4717094-465e-446e-8fe8-f74db65be43d": {
+            "id": "a4717094-465e-446e-8fe8-f74db65be43d",
+            "name": "predicted_score",
+            "type": "ClassAttribute",
+            "owner": "c09d4937-80c8-4acf-bd3b-de3d7918a337",
+            "bounds": {
+              "x": -799.5,
+              "y": 60.5,
+              "width": 189,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "float",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "32a2fe39-e6f0-4933-9883-f4b8a94e08c7": {
+            "id": "32a2fe39-e6f0-4933-9883-f4b8a94e08c7",
+            "name": "+ method()",
+            "type": "ClassMethod",
+            "owner": "c09d4937-80c8-4acf-bd3b-de3d7918a337",
+            "bounds": {
+              "x": -799.5,
+              "y": 90.5,
+              "width": 189,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          }
+        },
+        "relationships": {
+          "d30c041b-7075-40e6-9c02-cb31d3ce245e": {
+            "id": "d30c041b-7075-40e6-9c02-cb31d3ce245e",
+            "name": "user_preference_assoc",
+            "type": "ClassBidirectional",
+            "owner": null,
+            "bounds": {
+              "x": -600,
+              "y": -300,
+              "width": 250,
+              "height": 48
+            },
+            "path": [
+              {
+                "x": 0,
+                "y": 10
+              },
+              {
+                "x": 250,
+                "y": 10
+              }
+            ],
+            "source": {
+              "direction": "Right",
+              "element": "bf297626-5440-406f-8300-4354a72f39d7",
+              "multiplicity": "1.. 1",
+              "role": "belongs_to"
+            },
+            "target": {
+              "direction": "Left",
+              "element": "dcb8fb04-2b21-42da-a434-3ff82c402e22",
+              "multiplicity": "0.. 1",
+              "role": "has_preference"
+            },
+            "isManuallyLayouted": false
+          },
+          "62b51cea-f763-46d8-90b0-e45d0bc59e21": {
+            "id": "62b51cea-f763-46d8-90b0-e45d0bc59e21",
+            "name": "user_recommendation_assoc",
+            "type": "ClassBidirectional",
+            "owner": null,
+            "bounds": {
+              "x": -817.1999969482422,
+              "y": -240,
+              "width": 168.34999656677246,
+              "height": 239
+            },
+            "path": [
+              {
+                "x": 132.1999969482422,
+                "y": 230
+              },
+              {
+                "x": 132.1999969482422,
+                "y": 0
+              }
+            ],
+            "source": {
+              "direction": "Up",
+              "element": "c09d4937-80c8-4acf-bd3b-de3d7918a337",
+              "multiplicity": "0.. *",
+              "role": "recommendations"
+            },
+            "target": {
+              "direction": "Down",
+              "element": "bf297626-5440-406f-8300-4354a72f39d7",
+              "multiplicity": "1.. 1",
+              "role": "for_user"
+            },
+            "isManuallyLayouted": false
+          },
+          "d3f97b97-4788-412b-97f1-6bbf73769448": {
+            "id": "d3f97b97-4788-412b-97f1-6bbf73769448",
+            "name": "book_recommendation_assoc",
+            "type": "ClassBidirectional",
+            "owner": null,
+            "bounds": {
+              "x": -610,
+              "y": 50,
+              "width": 440,
+              "height": 48
+            },
+            "path": [
+              {
+                "x": 0,
+                "y": 10
+              },
+              {
+                "x": 440,
+                "y": 10
+              }
+            ],
+            "source": {
+              "direction": "Right",
+              "element": "c09d4937-80c8-4acf-bd3b-de3d7918a337",
+              "multiplicity": "0.. *",
+              "role": "in_recommendations"
+            },
+            "target": {
+              "direction": "Upleft",
+              "element": "41571692-f0b8-4bd8-838e-4d3799087c62",
+              "multiplicity": "1.. 1",
+              "role": "recommended_book"
+            },
+            "isManuallyLayouted": false
+          }
+        },
+        "assessments": {}
+      },
+      "lastUpdate": "2026-02-03T09:27:36.993Z"
+    },
+    "ObjectDiagram": {
+      "id": "b90504a5-4a38-4b91-a64a-759699da6143",
+      "title": "Object Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "ObjectDiagram",
+        "size": {
+          "width": 40,
+          "height": 40
+        },
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "elements": {},
+        "relationships": {},
+        "assessments": {},
+        "referenceDiagramData": {
+          "version": "3.0.0",
+          "type": "ClassDiagram",
+          "size": {
+            "width": 40,
+            "height": 40
+          },
+          "interactive": {
+            "elements": {},
+            "relationships": {}
+          },
+          "elements": {},
+          "relationships": {},
+          "assessments": {}
+        }
+      },
+      "lastUpdate": "2026-01-27T12:26:51.729Z"
+    },
+    "StateMachineDiagram": {
+      "id": "264f02fc-b549-49bd-8973-1e5b78ec6e27",
+      "title": "State Machine Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "StateMachineDiagram",
+        "size": {
+          "width": 40,
+          "height": 40
+        },
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "elements": {},
+        "relationships": {},
+        "assessments": {}
+      },
+      "lastUpdate": "2026-01-27T12:26:56.648Z"
+    },
+    "AgentDiagram": {
+      "id": "ea97e75d-94b9-4581-aea4-16ca5ecae0a1",
+      "title": "Agent Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "AgentDiagram",
+        "size": {
+          "width": 40,
+          "height": 40
+        },
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "elements": {},
+        "relationships": {},
+        "assessments": {}
+      },
+      "lastUpdate": "2026-01-27T12:26:59.392Z"
+    },
+    "GUINoCodeDiagram": {
+      "id": "504394ea-c9a1-44bf-9bc0-2558efffb298",
+      "title": "GUI Diagram",
+      "model": {
+        "pages": [
+          {
+            "name": "Home",
+            "frames": [
+              {
+                "component": {
+                  "type": "wrapper",
+                  "stylable": [
+                    "background",
+                    "background-color",
+                    "background-image",
+                    "background-repeat",
+                    "background-attachment",
+                    "background-position",
+                    "background-size"
+                  ],
+                  "components": [
+                    {
+                      "tagName": "section",
+                      "classes": [
+                        "bdg-sect"
+                      ],
+                      "components": [
+                        {
+                          "tagName": "h1",
+                          "type": "text",
+                          "classes": [
+                            "heading"
+                          ],
+                          "components": [
+                            {
+                              "type": "textnode",
+                              "content": "Insert title here"
+                            }
+                          ]
+                        },
+                        {
+                          "tagName": "p",
+                          "type": "text",
+                          "classes": [
+                            "paragraph"
+                          ],
+                          "components": [
+                            {
+                              "type": "textnode",
+                              "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "head": {
+                    "type": "head"
+                  },
+                  "docEl": {
+                    "tagName": "html"
+                  }
+                },
+                "id": "6rqsQr0ASSffAECB"
+              }
+            ],
+            "id": "o8Ftka7vjQ6xT70d"
+          }
+        ],
+        "styles": [],
+        "assets": [],
+        "symbols": [],
+        "version": "0.21.13"
+      },
+      "lastUpdate": "2026-02-03T08:30:34.440Z"
+    },
+    "QuantumCircuitDiagram": {
+      "id": "3bf79cc6-933a-4536-8b4b-6217cc82bdd4",
+      "title": "Quantum Circuit",
+      "model": {
+        "cols": [],
+        "gates": [],
+        "gateMetadata": {},
+        "classicalBitCount": 0,
+        "version": "1.0.0"
+      },
+      "lastUpdate": "2026-01-27T12:27:03.214Z"
+    }
+  },
+  "settings": {
+    "defaultDiagramType": "ClassDiagram",
+    "autoSave": true,
+    "collaborationEnabled": false
+  }
+}
